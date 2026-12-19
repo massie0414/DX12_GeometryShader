@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.aps
+*.ipch
+
+# ビルド出力
+bin/
+obj/
+x64/
+Debug/
+Release/

@@ -1,0 +1,7 @@
+# テキストファイルの改行コードはリポジトリ内では LF に正規化する
+* text=auto
+
+# Visual Studio のソリューション・プロジェクトは CRLF で取り出す
+*.sln             text eol=crlf
+*.vcxproj         text eol=crlf
+*.vcxproj.filters text eol=crlf
